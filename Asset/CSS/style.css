@@ -1,0 +1,60 @@
+/* Header Area Styles */
+@font-face {
+    font-family: weather_sunday;
+    src: url("/Asset/weather_sunday/Weather\ Sunday\ -\ Personal\ Use.otf");
+}
+
+.main_header {
+    background-color: lightblue;
+    display: flex;
+    align-items: center;
+    /* Center vertically */
+    justify-content: center;
+    /* Center horizontally */
+    padding: 20px 30px;
+    border-radius: 0 0 18px 18px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    gap: 40px;
+    /* Space between items */
+}
+
+.header-left-side {
+    
+    size: 50%;
+    background-color: lightblue;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.logo img {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.weatherApp h1 {
+    padding: 10px;
+    font-size: 1.5rem;
+    color: #003366;
+    margin: 0;
+    font-weight: 700;
+    letter-spacing: 1px;
+    white-space: nowrap;
+    font-family: weather_sunday, sans-serif;
+}
+
+.header-right-side {
+    display: flex;
+    align-items: center;
+}
+
+.header-right-side input[type="text"] {
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+}
